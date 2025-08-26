@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "backend",
+    "frontend",
+    "code_gen"
+]

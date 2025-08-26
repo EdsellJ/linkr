@@ -1,0 +1,9 @@
+[build]
+dist = "../dist"   # Important! Points Trunk output to your dist/ folder
+
+[[copy]]
+source = "static"
+dest = "static"
+
+[watch]
+ignore = ["../dist"]  # Optional: avoid watching dist/
